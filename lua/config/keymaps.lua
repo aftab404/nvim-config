@@ -105,20 +105,15 @@ end, { desc = "Open file explorer in a new tab" })
 
 -- Open Claude Code in a new tab ((t)ab (c)laude)
 
-vim.keymap.set("n", "<leader>tc", function()
+vim.keymap.set("n", "<leader>ta", function()
 	vim.cmd.tabnew()
 	vim.cmd.term("claude")
 	vim.api.nvim_feedkeys("i", "n", false)
-end, { desc = "Open Claude Code in a new tab" })
+end, { desc = "Open AI in a new tab" })
 
 -- Open AI chat in a new split ((s)plit (a)I)
 
 vim.keymap.set("n", "<leader>sa", function()
-	vim.cmd.vsplit()
-	vim.cmd.term("agent")
-end, { desc = "Open AI in a new split" })
-
-vim.keymap.set("n", "<leader>sc", function()
 	vim.cmd.vsplit()
 	vim.cmd.term("claude")
 end, { desc = "Open AI in a new split" })
